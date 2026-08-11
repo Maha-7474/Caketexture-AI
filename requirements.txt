@@ -1,0 +1,13 @@
+# Cake Quality Assessment Requirements
+python-dateutil>=2.8.2
+numpy>=1.22.0
+pandas>=1.4.0
+opencv-python>=4.5.5.64
+scikit-learn>=1.0.2
+scikit-image>=0.19.2
+matplotlib>=3.5.1
+seaborn>=0.11.2
+pillow>=9.0.1
+joblib>=1.1.0
+streamlit>=1.12.0
+xgboost>=1.6.0

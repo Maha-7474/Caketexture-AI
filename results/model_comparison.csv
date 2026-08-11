@@ -1,0 +1,25 @@
+Target,Model,Accuracy,Precision,Recall,Weighted_F1,Macro_F1
+Softness,Logistic Regression,0.8333,0.8889,0.8333,0.8333,0.8667
+Softness,K-Nearest Neighbors,0.8333,0.8889,0.8333,0.8333,0.8667
+Softness,Decision Tree,1.0,1.0,1.0,1.0,1.0
+Softness,Random Forest,0.8333,0.8889,0.8333,0.8333,0.8667
+Softness,Support Vector Machine,0.8333,0.8889,0.8333,0.8333,0.8667
+Softness,XGBoost,1.0,1.0,1.0,1.0,1.0
+Moisture,Logistic Regression,1.0,1.0,1.0,1.0,1.0
+Moisture,K-Nearest Neighbors,1.0,1.0,1.0,1.0,1.0
+Moisture,Decision Tree,1.0,1.0,1.0,1.0,1.0
+Moisture,Random Forest,1.0,1.0,1.0,1.0,1.0
+Moisture,Support Vector Machine,1.0,1.0,1.0,1.0,1.0
+Moisture,XGBoost,1.0,1.0,1.0,1.0,1.0
+Sponginess,Logistic Regression,1.0,1.0,1.0,1.0,1.0
+Sponginess,K-Nearest Neighbors,1.0,1.0,1.0,1.0,1.0
+Sponginess,Decision Tree,1.0,1.0,1.0,1.0,1.0
+Sponginess,Random Forest,1.0,1.0,1.0,1.0,1.0
+Sponginess,Support Vector Machine,1.0,1.0,1.0,1.0,1.0
+Sponginess,XGBoost,1.0,1.0,1.0,1.0,1.0
+Overall_quality,Logistic Regression,1.0,1.0,1.0,1.0,1.0
+Overall_quality,K-Nearest Neighbors,1.0,1.0,1.0,1.0,1.0
+Overall_quality,Decision Tree,1.0,1.0,1.0,1.0,1.0
+Overall_quality,Random Forest,1.0,1.0,1.0,1.0,1.0
+Overall_quality,Support Vector Machine,0.6667,0.4444,0.6667,0.5333,0.4
+Overall_quality,XGBoost,1.0,1.0,1.0,1.0,1.0
