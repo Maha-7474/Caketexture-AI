@@ -1,3 +1,2 @@
-# System packages required for Linux / Streamlit Community Cloud deployment
 libgl1
 libglib2.0-0
